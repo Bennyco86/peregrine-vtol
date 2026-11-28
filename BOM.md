@@ -10,16 +10,16 @@ Where available, links point to manufacturer or retailer references checked on 3
 
 | Group | NZD (est.) |
 |---|---|
-| Flight electronics (#1–11a) | $957 |
+| Flight electronics (#1–11) | $883 |
 | Wiring consumables (#12–17) | $39 |
 | Filament (ASA, 1 kg spool) | $44 |
 | Hardware (#24–30) | $19 |
-| **Aircraft total** | **≈ $1,059** |
+| **Aircraft total** | **≈ $985** |
 | Spare battery (strongly recommended) | $53 |
 | Ground: radio + HDZero BoxPro goggles + charger | $840 |
-| **Total to fly, with nothing already owned** | **≈ $1,952** |
+| **Total to fly, with nothing already owned** | **≈ $1,878** |
 
-If you already own a radio, goggles and a charger, the aircraft alone is about **NZ$1,060**.
+If you already own a radio, goggles and a charger, the aircraft alone is about **NZ$985**.
 
 Model column: **CAD** = vendor STEP used in the assembly (not redistributed, see the README) · **ENV** = envelope modelled from the datasheet · **OWN** = designed in this project
 
@@ -29,7 +29,7 @@ Model column: **CAD** = vendor STEP used in the assembly (not redistributed, see
 |---|-----|------|------|----------------|-------|-----|-----|
 | 1 | 1 | Holybro **Kakute H7** (v1.3 or newer) + **Tekko32 F4 4-in-1 50A** stack | Flight controller + 4-in-1 ESC | 30.5 × 30.5 mm, 3–6S, 8-pin JST-SH FC↔ESC cable included | CAD | $236 | [Holybro (official)](https://holybro.com/products/kakute-h7-v1-stacks) |
 | 2 | 4 | **Hobbywing XRotor 2807 1300 KV** | Lift / thrust | Ø34 × 20.5 mm, **4 × M3 on a Ø19 mm circle** (the nacelle is drilled for this), M5 shaft. Many other 2807s use a 19 × 19 mm *square*, so check before you buy. | ENV | $140 (4 × $35) | [Hobbywing (official)](https://www.hobbywingdirect.com/products/xrotor-fpv-2807-motors) |
-| 3 | 2 + 2 (+ spares) | 7″ tri-blade **high-pitch** props, CW + CCW: **Gemfan Hurricane 7050** (7×5) | Thrust. Pitch sets top speed: 7×4 tops out around 120–130 km/h, 7×5 gives about 183 km/h of pitch speed and 7×6 about 220 km/h | M5 hub. Start with 7050s for hover tuning, then try 7×6 for the 200 km/h runs | — | $21 (2 packs) | [RaceDayQuads](https://www.racedayquads.com/products/gemfan-hurricane-7050-durable-tri-blade-7-prop-4-pack-choose-your-color) |
+| 3 | 2 + 2 (+ spares) | 7″ tri-blade **high-pitch** props, CW + CCW: **Gemfan Hurricane 7050** (7×5) | Thrust. Pitch sets top speed: 7×4 tops out around 120–130 km/h, 7×5 gives about 183 km/h of pitch speed and 7×6 about 220 km/h | M5 hub. The 7050 is the highest-pitch 7″ FPV prop found for sale (15 Nov 2026); no 7×6 listing was found. Fit M5 aluminium bullet prop nuts in place of the plain nuts to streamline the hubs | — | $21 (2 packs) | [RaceDayQuads](https://www.racedayquads.com/products/gemfan-hurricane-7050-durable-tri-blade-7-prop-4-pack-choose-your-color) |
 | 4 | 1 | HDZero **Freestyle V2** VTX | Digital video TX | 20 × 20 mm, U.FL, MIPI, 6-pin to the FC. Buy the VTX-only option if the listing offers one. | CAD | $201 | [HDZero (official)](https://hdzero.us/products/hdzero-freestyle-v2-vtx) · [Pyrodrone](https://pyrodrone.com/products/hdzero-freestyle-v2-20x20-25-1000mw-hd-vtx-u-fl) |
 | 5 | 1 | 5.8 GHz U.FL antenna, RHCP (Foxeer Lollipop 4 Plus, U.FL) | Video antenna | Exits the tail on the body axis | CAD | $18 (2-pack) | [Foxeer (official)](https://www.foxeer.com/foxeer-lollipop-4-plus-high-quality-5-8g-2-6dbi-fpv-omni-lds-antenna-g-374) |
 | 6 | 1 | HDZero **Micro V3** camera (replaces the discontinued Micro V2) | FPV camera | Same 19 × 19 mm micro mount as the V2 in the CAD; the V3 body is 24 mm deep, so check the fit in the nose cradle. MIPI cable not included. | CAD | $100 | [HDZero (official)](https://hdzero.us/products/hdzero-micro-v3-camera) |
@@ -38,8 +38,7 @@ Model column: **CAD** = vendor STEP used in the assembly (not redistributed, see
 | 9 | 1 | Holybro **Micro M10 GPS** | Position / RTL | 25 × 25 mm, JST-GH 6-pin (UART + I²C compass), mounted in the nose | CAD | $49 | [Holybro (official)](https://holybro.com/products/micro-m10-gps) |
 | 10 | 1 | ExpressLRS 2.4 GHz receiver: **RadioMaster RP1 V2** | RC link | about 11 × 18 × 3 mm, CRSF on UART6 | ENV | $30 | [RadioMaster (official)](https://radiomasterrc.com/products/rp1-expresslrs-2-4ghz-nano-receiver) |
 | 11 | 1 | 6S 2200 mAh LiPo, XT60: **CNHL G+Plus 70C** | Power. Expect only 2–3 min at full speed | 109 × 35 × 51 mm, about 349 g. The tray pocket is 111 mm long. | ENV | $53 | [CNHL (official)](https://chinahobbyline.com/products/cnhl-gplus-series-2200mah-22-2v-6s-70c-lipo-battery-with-xt60-plug) |
-| 11a | 1 | **Matek ASPD-4525** digital airspeed sensor (MS4525DO, I²C, comes with pitot + tubing) | Real airspeed for gain scaling, speed limits and the OSD. Strongly recommended for high-speed flight | Pitot must sit in clean air ahead of the canards (see WIRING.md) | — | $74 | [Matek (official)](https://www.mateksys.com/?portfolio=aspd-4525) |
-| | | | | | | **$957** | |
+| | | | | | | **$883** | |
 
 ## Wiring consumables
 
@@ -83,6 +82,34 @@ For 200 km/h, print the wings and canards in **ASA or carbon-fibre nylon (PA-CF)
 | 29 | 16 | 1.75 mm filament pins, 12 mm long | Wing top ↔ bottom alignment (plus CA or epoxy) | incl. | Offcuts of your filament |
 | 30 | 1 | Battery strap, 20 mm | Battery retention | $7 | — |
 | | | | | **$19** | |
+
+### Rev 3 changes (modelled 15 Nov 2026, not yet printed or tested)
+
+Rev 3 of the body, both wing parts and the nose tip removes the need for glue on the wings and fixes the nose tip thread. The Rev 3 STEP files are in `cad/step` (`Body Rev 3`, `Wing - Top Part Rev 3`, `Wing - Bottom Part Rev 3`).
+
+| # | Qty | Part | Used for | Replaces |
+|---|-----|------|----------|----------|
+| 24 | 16 | **M3 × 12** socket screws | Motors → nacelles. They now pass through a plug on `Wing - Bottom Part Rev 3` (heads in counterbores, reached from below before the spike goes in), so the motor screws clamp the two wing halves together. Check your motor's maximum screw depth: this leaves about 3 mm in the motor base | M3 × 8 |
+| 31 | 8 | **M3 × 16** screws, button or socket head | Wing root lock: two per wing, across the root fairing and through each wing tab (3.4 mm clearance on the head side, 2.6 mm pilot on the far side so the screw cuts its own thread) | Glue at the root |
+| 32 | 4 | M5 aluminium bullet prop nuts | Streamlined prop hubs. Match the thread direction to your motors | Plain M5 nuts |
+
+`Nose Tip Rev 3`: the internal thread now runs out through the rim, so it starts cleanly on the collar.
+
+### Rev 4 nose (modelled 28 Nov 2026, not yet printed or tested)
+
+One short, rounded nose replaces the nose cone and the screw-on tip. The nose tip moves from about Y 452 to Y 348 (about 104 mm shorter). In the CAD at the same density, the nose drops from about 190 g (cone + tip) to about 59 g. The camera is fixed at **15° uptilt** behind a flat window, the GPS lies flat on a shelf over the VTX, and nothing sticks out of the airframe.
+
+| # | Qty | Part | Used for | Replaces |
+|---|-----|------|----------|----------|
+| 19 | 1 | `Nose Rev 4` (`cad/step/Nose Rev 4.step`) | One-piece nose. Same twist-lock collar and lugs as Rev 3 (service hatch, do not glue). The front is cut flat at 15°, with a 28 mm × 1 mm window pocket and a 24 mm camera opening centred 5 mm above the body axis. Two internal cheeks hold the camera on its side screws, and two 4.5 mm flush holes in the skin give driver access | `Nose Cone Rev 2/3` + `Nose Tip Rev 2/3` |
+| 23 | 1 | `Avionics Tray` (updated) | Front trimmed to Y 313 and narrowed to ±20 mm ahead of Y 285 to fit inside the nose. Adds a 1.5 mm GPS shelf on two legs, 2.9 mm above the VTX (Y 276.5–311), and two 2 × 22 mm battery strap slots | Earlier tray |
+| 27 | 1 | Double-sided foam tape (3M VHB or GPS mounting pad) | GPS → shelf over the VTX, lying flat with the antenna toward the canopy and the plug facing aft | 4 × M2 × 5 GPS screws |
+| 28 | 2 | M2 × 6 screws | Camera → nose cheeks (fixed at 15°, no pivot) | Camera tilt pivot |
+| 33 | 1 | Clear polycarbonate disc, Ø28 × 1 mm | Camera window, glued into the pocket | Lens window in the nose tip |
+
+Check the camera before you print: the CAD uses the Micro V2 (21 mm deep), and the V3 is about 24 mm deep. There is room behind the camera, but the MIPI plug sits about 3 mm further back. The MIPI run from the VTX to the camera is now only about 15 mm, so use the shortest HDZero MIPI cable that still lets the nose twist off.
+
+Check before you fly: the GPS now sits about 3 mm above the VTX. Check the satellite count with the VTX powered. If it drops, put copper tape (grounded) on the underside of the shelf. The balance point also moves aft (about 20–30 mm by estimate), so weigh the real parts and check the balance before the first flight.
 
 ## Ground equipment (not on the aircraft)
 

@@ -22,10 +22,10 @@ Q_TAILSIT_ENABLE,2
 # nose-down pitch (deg) at which the forward transition is complete
 Q_TAILSIT_ANGLE,45
 
-# ---------- Airspeed sensor (Matek ASPD-4525, MS4525DO on I2C) ----------
-# Keep ARSPD_USE,0 until the sensor reads sensibly (blow on the pitot, check the HUD),
-# then set it to 1. Check ARSPD_BUS against the I2C bus used on your board.
-ARSPD_TYPE,1
+# ---------- Airspeed: no sensor ----------
+# No pitot or anything outside the airframe. ArduPilot uses its synthetic airspeed
+# estimate (GPS + wind estimate); OSD/record speed is GPS ground speed.
+ARSPD_TYPE,0
 ARSPD_USE,0
 AIRSPEED_MIN,18
 AIRSPEED_CRUISE,30

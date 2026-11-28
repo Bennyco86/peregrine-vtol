@@ -47,6 +47,6 @@ ArduPilot treats forward flight as the "normal" attitude for a tail-sitter. Lay 
 3. `QLOITER` once GPS and the compass are healthy.
 4. Only after a stable hover: transition at 30 m+ in `FBWA`, with a quick switch back to `QHOVER`.
 
-5. **Going fast (target 200 km/h / 56 m/s):** fit the airspeed sensor and calibrate it before trusting it (`ARSPD_USE = 1` only after the HUD reads sensibly). Recompute `Q_TAILSIT_DSKLD` from your real all-up weight. Raise speed in steps (25 → 35 → 45 → 56 m/s). If it oscillates at speed, lower `Q_TAILSIT_GSCMIN`. Swap 7×5 props for 7×6 only once hover and transitions are solid.
+5. **Going fast (target 200 km/h / 56 m/s):** there is no airspeed sensor, so ArduPilot flies on its synthetic airspeed estimate and the OSD shows GPS ground speed. Check that the estimated airspeed in the log tracks GPS speed on calm-day passes before going faster. Recompute `Q_TAILSIT_DSKLD` from your real all-up weight. Raise speed in steps (25 → 35 → 45 → 56 m/s). If it oscillates at speed, lower `Q_TAILSIT_GSCMIN`. Swap 7×5 props for 7×6 only once hover and transitions are solid.
 
 Always follow your local aviation rules (registration, line-of-sight/FPV spotter rules, no-fly zones).

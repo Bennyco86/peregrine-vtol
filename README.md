@@ -96,8 +96,9 @@ The assembly STEP in `cad/step/` already leaves them out.
 ## Status
 
 - ✅ CAD complete, interference-checked, all wiring connected
-- ✅ ArduPilot parameters written (names checked against the ArduPilot docs, **not yet flight-tested**)
-- ⏳ First build and hover test
+- ✅ ArduPilot parameters written (names checked against the ArduPilot docs, use of these exact settings in flight is unconfirmed)
+- ✅ **First flight demonstrated (hover).** On 16 December 2026, Christopher Giacomo reported successful hover flights with his modified Peregrine build. A later issue during a rapid climb is under investigation.
+- ⏳ Transition to forward flight has yet to be demonstrated.
 - ✅ CFD at the 200 km/h target: drag 9.9 N
 - ⏳ Mass properties + measured all-up weight (sets `Q_TAILSIT_DSKLD`)
 - ✅ No airspeed sensor or pitot: nothing sticks out of the airframe; speed comes from GPS
